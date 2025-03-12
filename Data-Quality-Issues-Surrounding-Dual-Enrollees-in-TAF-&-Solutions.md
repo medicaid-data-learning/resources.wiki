@@ -9,22 +9,22 @@ Oregon Health & Science University (OHSU) has developed an [open-source GitHub r
 * Reliable measures of death as well as utilization outcomes
 
 **Example 1: Outcomes of Medicaid Managed Care and Managed Long-Term Services and Supports (MLTSS)**
-Problem: Nonexistent/missing/unreliable utilization data in TAF for beneficiaries in MLTSS and to some extent in Comprehensive Managed Care​
-Solution: Measure hospital admission rates using Medicare claims for duals, even those in MLTSS
+* Problem: Nonexistent/missing/unreliable utilization data in TAF for beneficiaries in MLTSS and to some extent in Comprehensive Managed Care​
+* Solution: Measure hospital admission rates using Medicare claims for duals, even those in MLTSS
 
 **Example 2: Transitions from Medicaid to Medicare at Age 65**
 Approach: Link Medicaid-only beneficiaries just prior to age 65 with their Medicare + Medicaid data after age 65 to examine utilization trajectories using regression discontinuities
 
-Problem: Under Medicaid expansions, the marginal benefit of a transition to Medicare is unclear​
-Solution: Link Medicaid-only beneficiaries just prior to age 65 with their Medicare + Medicaid data after age 65 to examine utilization trajectories
+* Problem: Under Medicaid expansions, the marginal benefit of a transition to Medicare is unclear​
+* Solution: Link Medicaid-only beneficiaries just prior to age 65 with their Medicare + Medicaid data after age 65 to examine utilization trajectories
 
 **Example 3: Compare Spending for Duals Primarily Using Health Centers versus Other**
-Problem: Health Centers are thought to provide high-value care for low-income people generally, but it is unclear whether they do so for duals​
-Solution: Link Medicare and Medicaid data to compare utilization and spending for duals who use health centers versus going elsewhere for primary care.
+* Problem: Health Centers are thought to provide high-value care for low-income people generally, but it is unclear whether they do so for duals​
+* Solution: Link Medicare and Medicaid data to compare utilization and spending for duals who use health centers versus going elsewhere for primary care.
 
 **Example 4: Examining the Intersection of Medicare and Medicaid for Post-Acute Care​**
-Problem: Medicaid funds HCBS, but Medicare also funds home care. Does use of Medicaid HCBS affect use of Medicare post-acute care?​
-Solution: Link Medicare and Medicaid data to compare choices of Medicare-funded post-acute care (home-based versus SNF) by whether or not Medicaid HCBS is used.
+* Problem: Medicaid funds HCBS, but Medicare also funds home care. Does use of Medicaid HCBS affect use of Medicare post-acute care?​
+* Solution: Link Medicare and Medicaid data to compare choices of Medicare-funded post-acute care (home-based versus SNF) by whether or not Medicaid HCBS is used.
 
 
 # Identification of LTSS in TAF 
